@@ -1,4 +1,4 @@
-Handle,SKU,Name,Category,Description,Sold by weight,Option 1 name,Option 1 value,Option 2 name,Option 2 value,Option 3 name,Option 3 value,Cost,Barcode,SKU of included item,Quantity of included item,Track stock,Available for sale,Default price,In stock,Low stock
+Handle,SKU,Name,Category,Description,Sold by weight,Option 1 name,Option 1 value,Option 2 name,Option 2 value,Option 3 name,Option 3 value,Cost,Barcode,SKU of included item,Quantity of included item,Track stock,Available for sale [Sach Ang Teuk Kapi],Price [Sach Ang Teuk Kapi],In stock [Sach Ang Teuk Kapi],Low stock [Sach Ang Teuk Kapi]
 ,SET-S,ឈុតសាច់អាំង 50 000៛,ឈុតសាច់អាំង,Small BBQ set with veggies and Teuk Kapi,N,,,,,,,5.50,,,,N,Y,12.50,,
 ,SET-L,ឈុតសាច់អាំង 80 000៛,ឈុតសាច់អាំង,Signature large BBQ set with veggies and Teuk Kapi,N,,,,,,,8.00,,,,N,Y,20.00,,
 ,PLT-S,សាច់ថែម ចានតូច 12 000៛,សាច់ថែម,Extra meat small plate,N,,,,,,,1.20,,,,N,Y,3.00,,
