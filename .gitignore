@@ -1,0 +1,22 @@
+# macOS / OS metadata
+.DS_Store
+._*
+Thumbs.db
+
+# Office temporary / lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Local environment / secrets
+.env
+.env.*
