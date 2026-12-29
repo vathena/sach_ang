@@ -1,0 +1,29 @@
+Handle,SKU,Name,Category,Description,Sold by weight,Option 1 name,Option 1 value,Option 2 name,Option 2 value,Option 3 name,Option 3 value,Cost,Barcode,SKU of included item,Quantity of included item,Track stock,Available for sale,Default price,In stock,Low stock
+,SET-S,ឈុតតូច 50 000៛ (Small Set),ឈុតសាច់អាំង,Small BBQ set 300g beef + veg + Teuk Kapi,N,,,,,,,5.50,,,,N,Y,12.50,,
+,SET-L,ឈុតធំ 80 000៛ (Signature Set),ឈុតសាច់អាំង,Signature BBQ set 500g beef + veg + Teuk Kapi,N,,,,,,,8.00,,,,N,Y,20.00,,
+,SET-F,ឈុតគ្រួសារ 140 000៛ (Family Set),ឈុតសាច់អាំង,Family BBQ set 750g beef + squid + chicken feet + fried rice,N,,,,,,,14.70,,,,N,Y,35.00,,
+,PLT-S,សាច់ថែម ចានតូច 12 000៛,សាច់ថែម,Extra meat small plate,N,,,,,,,1.20,,,,N,Y,3.00,,
+,PLT-L,សាច់ថែម ចានធំ 20 000៛,សាច់ថែម,Extra meat large plate,N,,,,,,,2.00,,,,N,Y,5.00,,
+,GRL-01,មឹកអាំងទឹកត្រីកោះកុង 30 000៛,ម្ហូបអាំង និងក្លែម,Grilled squid with Koh Kong sauce,N,,,,,,,3.15,,,,N,Y,7.50,,
+,GRL-02,អណ្តាតគោបំពងល្ង 30 000៛,ម្ហូបអាំង និងក្លែម,Fried beef tongue with sesame,N,,,,,,,2.85,,,,N,Y,7.50,,
+,GRL-03,ជើងមាន់បំពងខ្ទឹមស 22 000៛,ម្ហូបអាំង និងក្លែម,Garlic fried chicken feet,N,,,,,,,1.76,,,,N,Y,5.50,,
+mango-salad,GRL-04-BF,ញាំស្វាយ 20 000៛,ម្ហូបអាំង និងក្លែម,Khmer mango salad,N,សាច់ (Protein),សាច់គោ (Beef),,,,,1.65,,,,N,Y,5.00,,
+mango-salad,GRL-04-SF,,,,,,ត្រីឆ្អើរ (Smoked Fish),,,,,1.65,,,,N,Y,5.00,,
+,GRL-05,ពោតលីងពងទាប្រៃ 16 000៛,ម្ហូបអាំង និងក្លែម,Stir-fried corn with salted egg,N,,,,,,,1.30,,,,N,Y,4.00,,
+,GRL-06,សាច់គោងៀត 24 000៛,ម្ហូបអាំង និងក្លែម,Sun-dried Khmer beef,N,,,,,,,2.10,,,,N,Y,6.00,,
+,SUP-01,ស្ងោរជ្រក់សាច់គោ 28 000៛,ស៊ុប និងបាយ,Khmer sour beef soup,N,,,,,,,2.30,,,,N,Y,7.00,,
+,RIC-01,បាយឆាពងទា 14 000៛,ស៊ុប និងបាយ,Egg fried rice,N,,,,,,,1.10,,,,N,Y,3.50,,
+,RIC-02,បាយស 4 000៛,ស៊ុប និងបាយ,Steamed white rice,N,,,,,,,0.30,,,,N,Y,1.00,,
+,BR-CAM-1,ស្រាបៀរព្រិល Cambodia 1កំប៉ុង 5 000៛,ស្រាបៀរព្រិល,Snow beer Cambodia 1 can (base stock SKU),N,,,,,,,0.58,,,,Y,Y,1.25,0,24
+,BR-CAM-12,ស្រាបៀរព្រិល Cambodia 1ថាស (12) 50 000៛,ស្រាបៀរព្រិល,Snow beer Cambodia 12-can tray,N,,,,,,,,,BR-CAM-1,12,,Y,12.50,,
+,BR-CAM-24,ស្រាបៀរព្រិល Cambodia 1កេស (24) 96 000៛,ស្រាបៀរព្រិល,Snow beer Cambodia 24-can case,N,,,,,,,,,BR-CAM-1,24,,Y,24.00,,
+,BR-HAN-1,ស្រាបៀរព្រិល Hanuman 1កំប៉ុង 5 000៛,ស្រាបៀរព្រិល,Snow beer Hanuman 1 can (base stock SKU),N,,,,,,,0.58,,,,Y,Y,1.25,0,24
+,BR-HAN-12,ស្រាបៀរព្រិល Hanuman 1ថាស (12) 50 000៛,ស្រាបៀរព្រិល,Snow beer Hanuman 12-can tray,N,,,,,,,,,BR-HAN-1,12,,Y,12.50,,
+,BR-HAN-24,ស្រាបៀរព្រិល Hanuman 1កេស (24) 96 000៛,ស្រាបៀរព្រិល,Snow beer Hanuman 24-can case,N,,,,,,,,,BR-HAN-1,24,,Y,24.00,,
+,BR-GAN-1,ស្រាបៀរព្រិល Ganzberg 1កំប៉ុង 5 000៛,ស្រាបៀរព្រិល,Snow beer Ganzberg 1 can (base stock SKU),N,,,,,,,0.58,,,,Y,Y,1.25,0,24
+,BR-GAN-12,ស្រាបៀរព្រិល Ganzberg 1ថាស (12) 50 000៛,ស្រាបៀរព្រិល,Snow beer Ganzberg 12-can tray,N,,,,,,,,,BR-GAN-1,12,,Y,12.50,,
+,BR-GAN-24,ស្រាបៀរព្រិល Ganzberg 1កេស (24) 96 000៛,ស្រាបៀរព្រិល,Snow beer Ganzberg 24-can case,N,,,,,,,,,BR-GAN-1,24,,Y,24.00,,
+,DRK-COKE,កូកា / ទឹកក្រូច 3 000៛,ភេសជ្ជៈ,Coke or canned soft drink,N,,,,,,,0.30,,,,Y,Y,0.75,0,24
+,DRK-WTR,ទឹកសុទ្ធ 2 000៛,ភេសជ្ជៈ,Bottled drinking water,N,,,,,,,0.25,,,,Y,Y,0.50,0,24
+iced-tea,DRK-TEA-LM,តែក្រូចឆ្មារ / Passion 6 000៛,ភេសជ្ជៈ,Iced fruit tea,N,រសជាតិ (Flavor),តែក្រូចឆ្មារ (Lemon Tea),,,,,0.38,,,,N,Y,1.50,,
+iced-tea,DRK-TEA-PS,,,,,,Passion,,,,,0.38,,,,N,Y,1.50,,
