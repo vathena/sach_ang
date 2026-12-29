@@ -176,7 +176,7 @@ sequenceDiagram
   សាខាបឹងត្របែក (ភូមិគ្រឹះអង្គរ)
   ផ្លូវ ៩៧ កែង ៤៩៨, សង្កាត់បឹងត្របែក
   ខណ្ឌចំការមន, រាជធានីភ្នំពេញ
-  Tel/Telegram: 088 55 666 26 / 097 344 14 44
+  Tel/Telegram: 088 55 66 626 / 097 344 11 44 / 016 639 388
   ```
 - **Receipt Footer (`1 USD = 4,000 KHR`):**
   ```text
@@ -190,39 +190,29 @@ sequenceDiagram
 ### 2. Feature Toggles & Single-Printer Routing (`Settings → Features`)
 - **Shifts:** `ON` (mandatory Opening Float, `Pay Out` logging, Closing cash count)
 - **Open Tickets:** `ON` + **Use Predefined Tickets:** `ON` (`Table 1`–`Table 20`, `Takeaway/Telegram`)
-- **Kitchen Printers:** `ON` -> Create Printer Group **`Kitchen & Grill`** containing `ឈុតសាច់អាំង`, `សាច់ថែម`, `ម្ហូបអាំង & ក្លែម`, `ស៊ុប & បាយ`.
+- **Kitchen Printers:** `ON` -> Create Printer Group **`Kitchen & Grill`** containing `ឈុតសាច់អាំង`, `សាច់ថែម`, `ឈុតស៊ុប`, `ក្លែម សាច់ & បាយ`, `ក្លែម សមុទ្រ & ត្រី`, and `ម្ហូបពិសេស`.
 - **Single-Printer App Setting (`POS App → Settings → Printers`):**
   - Enable **BOTH** `Print receipts and bills = ON` AND `Print orders = ON` (select `Kitchen & Grill` group).
   - *Verified Loyverse behavior:* When one printer has both toggles ON, Loyverse prints kitchen order slips whenever an Open Ticket is saved/updated, prints bills/receipts at checkout, and keeps the **RJ11 port strictly for Cash Drawer kicks** (drawer opens *only* on Cash sales/refunds/shift open-close/pay-outs — never on kitchen slips or KHQR!).
 - **Dining Options:** `ON` (`Dine-in`, `Takeaway`, `Delivery App`)
-- **Low Stock Notifications:** `ON` (for snow beer cans, Coke, water)
+- **Low Stock Notifications:** `ON` (for snow beer bottles/cans, Coke, water)
 - **Time Clock / KDS / CDS / Loyalty:** `OFF` in Phase 1.
 
-### 3. Menu Catalog, Composite Inventory & Color-Coded Grid (`1 USD = 4,000 KHR`)
-All prices below are clean multiples of `$0.25` (`1,000៛`) for frictionless USD/KHR cash handling:
+### 3. Menu Catalog & Color-Coded Grid (`1 USD = 4,000 KHR` — Updated From Menu Photos)
+Synced directly with [`loyverse-items-import.csv`](loyverse-items-import.csv) (**80 CSV data rows across 8 categories** — all food items convert cleanly to `$0.25` increments; beers include `$0.90` cans = `3,600៛`):
 
-| Category (POS Color) | SKU | Item Name (Khmer + KHR cue) | Price (USD) | KHR Equiv. | Est. COGS | Stock / Routing |
-| :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| **ឈុតសាច់អាំង** (Red) | `SET-S` | ឈុតតូច 50,000៛ | `$12.50` | `50,000៛` | `$5.50` | Kitchen Slip |
-| **ឈុតសាច់អាំង** (Red) | `SET-L` | ឈុតធំ 80,000៛ (Signature) | `$20.00` | `80,000៛` | `$8.00` | Kitchen Slip |
-| **ឈុតសាច់អាំង** (Red) | `SET-F` | ឈុតគ្រួសារ 140,000៛ | `$35.00` | `140,000៛` | `$14.70` | Kitchen Slip |
-| **សាច់ថែម** (Orange) | `PLT-S` | សាច់ថែម ចានតូច 12,000៛ | `$3.00` | `12,000៛` | `$1.20` | Kitchen Slip |
-| **សាច់ថែម** (Orange) | `PLT-L` | សាច់ថែម ចានធំ 20,000៛ | `$5.00` | `20,000៛` | `$2.00` | Kitchen Slip |
-| **ម្ហូបអាំង & ក្លែម** (Yellow) | `GRL-01` | មឹកអាំងទឹកត្រីកោះកុង 30,000៛ | `$7.50` | `30,000៛` | `$3.15` | Kitchen Slip |
-| **ម្ហូបអាំង & ក្លែម** (Yellow) | `GRL-02` | អណ្តាតគោបំពងល្ង 30,000៛ | `$7.50` | `30,000៛` | `$2.85` | Kitchen Slip |
-| **ម្ហូបអាំង & ក្លែម** (Yellow) | `GRL-03` | ជើងមាន់បំពងខ្ទឹមស 22,000៛ | `$5.50` | `22,000៛` | `$1.76` | Kitchen Slip |
-| **ម្ហូបអាំង & ក្លែម** (Yellow) | `GRL-04` | ញាំស្វាយ 20,000៛ *(សាច់គោ / ត្រីឆ្អើរ)* | `$5.00` | `20,000៛` | `$1.65` | Kitchen Slip |
-| **ម្ហូបអាំង & ក្លែម** (Yellow) | `GRL-05` | ពោតលីងពងទាប្រៃ 16,000៛ | `$4.00` | `16,000៛` | `$1.30` | Kitchen Slip |
-| **ម្ហូបអាំង & ក្លែម** (Yellow) | `GRL-06` | សាច់គោងៀត 24,000៛ | `$6.00` | `24,000៛` | `$2.10` | Kitchen Slip |
-| **ស៊ុប & បាយ** (Green) | `SUP-01` | ស្ងោរជ្រក់សាច់គោ 28,000៛ | `$7.00` | `28,000៛` | `$2.30` | Kitchen Slip |
-| **ស៊ុប & បាយ** (Green) | `RIC-01` | បាយឆាពងទា 14,000៛ | `$3.50` | `14,000៛` | `$1.10` | Kitchen Slip |
-| **ស៊ុប & បាយ** (Green) | `RIC-02` | បាយស 4,000៛ | `$1.00` | `4,000៛` | `$0.30` | Kitchen Slip |
-| **ស្រាបៀរព្រិល** (Blue) | `BR-[X]-1` | ស្រាបៀរព្រិល [Brand] ១ កំប៉ុង 5,000៛ | `$1.25` | `5,000៛` | `$0.58` | **Track Stock (cans)** |
-| **ស្រាបៀរព្រិល** (Blue) | `BR-[X]-12` | ស្រាបៀរព្រិល [Brand] ១ ថាស (12) 50,000៛ | `$12.50` | `50,000៛` | `$6.96` | **Composite: 12× `BR-[X]-1`** |
-| **ស្រាបៀរព្រិល** (Blue) | `BR-[X]-24` | ស្រាបៀរព្រិល [Brand] ១ កេស (24) 96,000៛ | `$24.00` | `96,000៛` | `$13.92` | **Composite: 24× `BR-[X]-1`** |
-| **ភេសជ្ជៈ** (Purple) | `DRK-COKE` | កូកា / ទឹកក្រូច 3,000៛ | `$0.75` | `3,000៛` | `$0.30` | **Track Stock (cans)** |
-| **ភេសជ្ជៈ** (Purple) | `DRK-WTR` | ទឹកសុទ្ធ 2,000៛ | `$0.50` | `2,000៛` | `$0.25` | **Track Stock (bottles)** |
-| **ភេសជ្ជៈ** (Purple) | `DRK-TEA` | តែក្រូចឆ្មារ / Passion 6,000៛ | `$1.50` | `6,000៛` | `$0.38` | Counter/Bar |
+| Category (POS Color) | Rows | Contents | Routing / Stock |
+| :--- | :---: | :--- | :--- |
+| **ឈុតសាច់អាំង** (Red) | `2` | `SET-S` ឈុតសាច់អាំង `50 000៛` (`$12.50`), `SET-L` ឈុតសាច់អាំង `80 000៛` (`$20.00`) | Kitchen Slip |
+| **សាច់ថែម** (Orange) | `2` | `PLT-S` ចានតូច `12 000៛` (`$3.00`), `PLT-L` ចានធំ `20 000៛` (`$5.00`) | Kitchen Slip |
+| **ឈុតស៊ុប** (Teal) | `3` | `SUP-BEEF` ស៊ុបគោ `35 000៛` (`$8.75`), `SUP-TMT` ស៊ុបប៉េងប៉ោះ `60 000៛` (`$15.00`), `SUP-TRT` ស៊ុបកន្ធាយ `80 000៛` (`$20.00`) | Kitchen Slip |
+| **ក្លែម សាច់ & បាយ** (Yellow) | `33` | 16 dual-size meat/offal/corn/crab fried rice dishes (`តូច 20 000៛ / $5.00`, `ធំ 30 000៛ / $7.50`) + `RIC-02` បាយស `4 000៛` (`$1.00`) | Kitchen Slip |
+| **ក្លែម សមុទ្រ & ត្រី** (Pink) | `16` | 8 dual-size seafood/shellfish/fish dishes (`តូច 20 000៛ / $5.00`, `ធំ 30 000៛ / $7.50`) | Kitchen Slip |
+| **ម្ហូបពិសេស** (Brown/Gold) | `8` | `SPC-01`–`08`: Eel/Salmon/Oyster (`40 000៛ / $10.00`), Fish w/ water mimosa & Grilled Chicken (`50 000៛ / $12.50`), 3 Turtle dishes (`80 000៛ / $20.00`) | Kitchen Slip |
+| **ស្រាបៀរព្រិល** (Blue) | `12` | 6 bottles (`Tiger Crystal`, `Heineken`, `Cambodia Lite`, `Cambodia`, `Cambodia Draft`, `Angkor`) + 6 cans (`Cambodia Lite`, `ABC Extra Stout`, `Hanuman Black`, `Hanuman Lite`, `Anchor`, `Ganzberg`) at `$0.90`–`$1.75` (`BR-*` SKUs) | **Track Stock (bottles/cans)** |
+| **ភេសជ្ជៈ** (Purple) | `4` | `DRK-COKE` `$0.75`, `DRK-WTR` `$0.50`, `DRK-TEA-LM` / `DRK-TEA-PS` `$1.50` | Counter/Bar (Coke & Water tracked) |
+
+*(Unconfirmed `Cost` fields on new food dishes and the 12 beer SKUs are intentionally left blank until chef/supplier invoices are entered. Bulk 12/24-pack beer discounts can be added as composite SKUs later once confirmed.)*
 
 ### 4. Modifiers, Fixed Discounts & ACLEDA Payment Types
 - **Modifiers:**

@@ -36,3 +36,21 @@ All automated checks passed with zero errors:
 1. Follow **Section 1** of [pos-setup-checklist-km.md](pos-setup-checklist-km.md) today (**29 Dec**): buy 2-ply numbered carbon books (`$5`), check counter Wi-Fi, create the shop Gmail + Loyverse Free account, and link **ACLEDA Bank** Joint KHQR Telegram alerts.
 2. Follow **Section 2** tomorrow (**30 Dec**): buy the 10" Android tablet (`$80–$85`), install Loyverse POS, and test-print **`សាច់អាំងទឹកកាពិ ឈុតធំ 80 000៛`** (Graphic Mode) + `24V` cash drawer kick **in the shop before paying**.
 3. Upload [loyverse-items-import.csv](loyverse-items-import.csv), paste [loyverse-watchdog.gs](loyverse-watchdog.gs) into Google Sheets, print & laminate [staff-quick-guide-km.md](staff-quick-guide-km.md), and run the **8-point acceptance test** before **31 Dec NYE** service.
+
+
+---
+
+## Update — Menu Photos & 12-SKU Beer List Imported (29 Dec 2026)
+
+### Changes Made
+- **[loyverse-items-import.csv](loyverse-items-import.csv):** Rebuilt from the two attached Khmer menu photos + the 12-SKU beer list — **80 data rows** (`55` unique POS tiles across **8 categories**, `25` secondary variant rows):
+  - **Menu Photo 2 (`ឈុតសាច់អាំង`, `សាច់ថែម`, `ឈុតស៊ុប` — 7 rows):** `SET-S`/`SET-L`, `PLT-S`/`PLT-L`, `SUP-BEEF` (`$8.75`), `SUP-TMT` **`ស៊ុបប៉េងប៉ោះ`** (`$15.00` corrected spelling), `SUP-TRT` (`$20.00`).
+  - **Menu Photo 1 (`ក្លែម សាច់ & បាយ`, `ក្លែម សមុទ្រ & ត្រី`, `ម្ហូបពិសេស` — 57 rows incl. `RIC-02`):** All **32 dishes** (24 dual-size `តូច 20 000៛ ($5.00) / ធំ 30 000៛ ($7.50)` + 8 fixed-price `40k / 50k / 80k` specialties), incl. confirmed spellings `មាន់ឆាង៉ាំង៉ូវ` and `អណ្តាតគោឆាអង្ក្រងកញ្ឆែត`.
+  - **Beers (`ស្រាបៀរព្រិល` — 12 rows, `BR-*` SKUs):** Exact 6 bottles + 6 cans (`$0.90–$1.75`; `CAMBODI` fixed to `Cambodia`). Tracked individually (`Track stock = Y`, `Low stock = 24`, `Cost` blank until supplier invoices are entered).
+  - **Soft Drinks (`ភេសជ្ជៈ` — 4 rows):** `DRK-COKE` (`$0.75`), `DRK-WTR` (`$0.50`), `DRK-TEA-LM`/`DRK-TEA-PS` (`$1.50`).
+- **[pos-setup-checklist-km.md](pos-setup-checklist-km.md):** Updated receipt header phone numbers to **`088 55 66 626 / 097 344 11 44 / 016 639 388`**, updated the 8-category tile color guide + `Kitchen & Grill` printer group, and updated acceptance test SKU to `BR-CAMLC-1` plus long Khmer subscript print check.
+- **[pos-setup-plan.md](pos-setup-plan.md):** Synced receipt header phones, `Kitchen & Grill` group, and 8-category / 80-row menu summary.
+
+### Validation Results
+- Python CSV validator passed cleanly: exact 21 Loyverse headers, UTF-8 without BOM, 80 data rows (81 lines), 55 unique items, 25 secondary variant rows with strictly empty inherited columns, zero commas/currency symbols in numeric cells, all KHR price cues match USD at `1 USD = 4,000 KHR`, all 12 `BR-*` SKUs configured properly, and `SET-L`/`SET-S`/`BR-*` compatibility preserved for [loyverse-watchdog.gs](loyverse-watchdog.gs).
+- Zero `file:///` links detected in `pos-setup/*.md`.
